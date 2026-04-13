@@ -2,6 +2,7 @@
 #define _FRACTOIN_HPP
 
 #include <iostream>
+#include <Windows.h>
 
 class Fraction {
 private:

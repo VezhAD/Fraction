@@ -1,33 +1,4 @@
-#include <iostream>
-#include <Windows.h>
-#include <string>
-#include"Test.hpp"
 #include "Fraction.hpp"
-
-/*class Test
-{
-public:
-	Test()
-	{
-
-	}
-	void PrintSize(int num)
-	{
-		std::cout << "Size: " << num << std::endl;
-	}
-	void SetA(int a)
-	{
-		this->a = a;
-	}
-	int GetA() const
-	{
-		return a;
-	}
-private:
-	static const int size = 5;
-	int marks[size];
-	int a;
-};*/
 
 int main() 
 {
